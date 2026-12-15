@@ -477,7 +477,7 @@
     },
     {
       title: '2. Mini-Loft Milanese (Soppalco H 298 cm)',
-      desc: 'Sfrutta il raro soffitto da 298 cm per RADDOPPIARE la superficie utile! Un soppalco architettonico in acciaio e rovere ospita un letto largo 130×200 in alto (88 cm liberi al soffitto), liberando sotto uno studio creativo XL da 190 cm + divanetto sotto finestra Nord + scala a cassettoni che lascia entrambe le finestre apribili.',
+      desc: 'Sfrutta il raro soffitto da 298 cm per RADDOPPIARE la superficie utile! Un soppalco architettonico in acciaio e rovere ospita un letto largo 130×200 in alto (88 cm liberi al soffitto), liberando sotto uno studio creativo XL da 190 cm + poltrona relax sotto finestra Nord + scala a U nell\'angolo Nord-Est accessibile direttamente dal centro stanza (0 ostacoli con scrivania e finestre 100% libere).',
       metrics: [
         { k: 'Letto Soppalco', v: '130×200 (h 182)' },
         { k: 'Mega Studio Sotto', v: '190 × 70 cm' },
@@ -498,16 +498,16 @@
           note: 'Quasi 2 metri di postazione pro incorniciata sotto il soppalco con parete acustica in rovere, zero riflessi dalle finestre e illuminazione dedicata a faretti LED incassati.'
         },
         {
-          id: 'stairsLow', type: 'stair_low', name: 'Scala Contenitore (Gradini 1–4 Sotto Finestra)',
-          x: 359, z: 132, w: 56, d: 120, y1: 0, y2: 92, face: 'W', swatch: '#b8946e',
-          dim: '4 gradoni-cassettone (h max 92 cm < davanzale)',
-          note: 'Soluzione d\'ingegno: i primi 4 gradoni salgono lungo la finestra Est restando TUTTI sotto i 92 cm così le ante della finestra si aprono al 100% sopra la scala!'
+          id: 'stairsLow', type: 'stair_low', name: 'Scala a U Nord-Est (Gradini 1–4 Accesso Libero)',
+          x: 275, z: 0, w: 140, d: 54, y1: 0, y2: 92, face: 'S', swatch: '#b8946e',
+          dim: '140 × 54 cm · 4 gradini (h 23–92 cm) su muro Nord pieno',
+          note: 'Accesso diretto e 100% libero dal centro stanza (nessun passaggio dietro la scrivania!): i gradini 1–4 salgono sul muro pieno Nord a destra della finestra fino al pianerottolo d\'angolo NE.'
         },
         {
-          id: 'stairsHigh', type: 'stair_high', name: 'Scala Contenitore (Gradini 5–7 su Muro Pieno)',
-          x: 359, z: 64, w: 56, d: 66, y1: 0, y2: 168, face: 'W', swatch: '#a6805b',
-          dim: 'Gradini 5–6 (33 cm) + pianerottolo Sbarco a L (h 161)',
-          note: 'Salgono esattamente sul tratto di muro Est pieno (0–131 cm) portandoti comodamente sul soppalco senza toccare la finestra, con vano scarpiera/cassetti integrato sotto.'
+          id: 'stairsHigh', type: 'stair_high', name: 'Scala & Sbarco Soppalco + Armadio Sottoscala',
+          x: 359, z: 54, w: 56, d: 64, y1: 0, y2: 168, face: 'W', swatch: '#a6805b',
+          dim: 'Gradini 5–6 (32 cm) + Sbarco 54×60 (h 161) + guardaroba sotto',
+          note: 'Curva a U sul muro pieno Est (termina 13 cm prima della finestra Est!) fino allo Sbarco protetto da parapetto che entra dritto nel soppalco, con capiente armadio/scarpiera sottoscala rivolto verso il centro stanza.'
         },
         {
           id: 'wardNW2', type: 'sliding_wardrobe', name: 'Armadio Scorrevole Filo Soffitto',
@@ -516,16 +516,16 @@
           note: 'Guardaroba principale a tutta altezza con ante scorrevoli complanari e 126 cm di zona spogliatoio all\'ingresso.'
         },
         {
-          id: 'daybedN', type: 'daybed', name: 'Divanetto Relax Sotto Finestra Nord',
-          x: 151, z: 0, w: 123, d: 54, y1: 0, y2: 46, face: 'S', swatch: '#8b9c93',
-          dim: '123 × 54 × h 46 cm + cuscini lounge',
-          note: 'Vera mini-zona living soleggiata per leggere, ascoltare musica o ospitare un amico, con cassettoni profondi nascosti nella base.'
+          id: 'daybedN', type: 'daybed', name: 'Poltrona Lounge Contenitore Sotto Finestra Nord',
+          x: 151, z: 0, w: 76, d: 54, y1: 0, y2: 46, face: 'S', swatch: '#8b9c93',
+          dim: '76 × 54 × h 46 cm + cassettoni',
+          note: 'Angolo lettura soleggiato sotto la finestra Nord che lascia 48 cm + l\'intero corridoio libero davanti al 1° gradino della scala!'
         },
         {
-          id: 'towerNE2', type: 'tall_library', name: 'Torre Libreria Filo Soffitto NE',
-          x: 281, z: 0, w: 69, d: 32, y1: 0, y2: 294, face: 'S', swatch: '#d3c2ac',
-          dim: '69 × 32 × h 294 cm',
-          note: 'Colonna libreria fino al soffitto adiacente allo sbarco scala, ideale per libri, vinili e oggetti di design.'
+          id: 'consoleE2', type: 'low_console', name: 'Mobiletto Studio Sotto Finestra Est',
+          x: 363, z: 132, w: 52, d: 50, y1: 0, y2: 46, face: 'W', swatch: '#d3c2ac',
+          dim: '52 × 50 × h 46 cm (sotto davanzale 96)',
+          note: 'Cassettiera e lampada d\'ambiente a portata di mano accanto alla sedia studio, 50 cm sotto il davanzale Est: finestra Est 100% apribile e angolo Sud-Est arioso e pieno di luce!'
         },
         {
           id: 'wallW2', type: 'mirror_library', name: 'Libreria Slim & Specchio Ingresso',
@@ -1043,7 +1043,7 @@
             transBuf.quad([rx+rw,ry,rz],[rx+rw+b,ry,rz],[rx+rw+b,ry,rz+rd],[rx+rw,ry,rz+rd],[0,1,0],rc,6);
           };
           addRing(it.x, it.z, it.w, it.d);
-          if (it.type === 'stair_high') addRing(306, 64, 53, 54);
+          if (it.type === 'stair_high') addRing(305, 58, 54, 60);
         }
       }
       switch (it.type) {
@@ -1103,14 +1103,14 @@
     localBox(opaqueBuf, it, 10, 28, 7, U-4, 48, V-4, sheet, 3);
     // Layered designer duvet + folded throw blanket at foot (West end)
     localBox(opaqueBuf, it, 64, 31, 6, U-3, 51, V-3, duvet, 3);
-    localBox(opaqueBuf, it, U-52, 49, 5, U-3, 52.5, V-2, throwC, 3);
+    localBox(opaqueBuf, it, U-52, 49, 5, U-2.2, 52.5, V-2, throwC, 3);
     // 2 Plush Pillows against East headboard + decorative bolster
     const midV = (V + 7) / 2;
     localBox(opaqueBuf, it, 12, 48, 12, 44, 60, midV-4, sheet, 3);
     localBox(opaqueBuf, it, 12, 48, midV+4, 44, 60, V-10, sheet, 3);
     localBox(opaqueBuf, it, 36, 48, midV-26, 52, 58, midV+26, duvet, 3);
     // Subtle wooden headboard ledge along South wall
-    localBox(opaqueBuf, it, 0, 74, 0, U, 77, 8, wood, 2);
+    localBox(opaqueBuf, it, 9, 74, 0, U, 77, 8, wood, 2);
   }
 
   // --- 2. CEILING-FLUSH SLIDING-DOOR WARDROBE (h = 294 cm!) ---
@@ -1339,18 +1339,22 @@
     localBox(opaqueBuf, it, 4, 0, 4, U-4, 8, V-4, P.metal, 4);
     localBox(opaqueBuf, it, 0, 8, 0, U, 43, V-2, body, 0);
     localBox(opaqueBuf, it, -0.5, 43, -0.5, U+0.5, 46, V+0.5, top, 2);
-    // 2 Wide sleek drawers
-    for (let i = 0; i < 2; i++) {
-      const u1 = 2 + i * ((U - 6) / 2 + 2), uw = (U - 6) / 2;
-      localBox(opaqueBuf, it, u1, 10, V-2, u1+uw, 41, V, hi(P.cabinetTrim, sel), 0);
-      localBox(opaqueBuf, it, u1 + uw*0.35, 35, V, u1 + uw*0.65, 37, V+1.3, P.metal, 4);
+    if (U < 70) {
+      localBox(opaqueBuf, it, 2, 10, V-2, U-2, 41, V, hi(P.cabinetTrim, sel), 0);
+      localBox(opaqueBuf, it, U*0.32, 35, V, U*0.68, 37, V+1.3, P.metal, 4);
+      localBox(opaqueBuf, it, U*0.5-6, 46, V*0.5-6, U*0.5+6, 58, V*0.5+6, P.metal, 4);
+      localBox(opaqueBuf, it, U*0.5-11, 58, V*0.5-11, U*0.5+11, 70, V*0.5+11, ledCol, 6);
+    } else {
+      for (let i = 0; i < 2; i++) {
+        const u1 = 2 + i * ((U - 6) / 2 + 2), uw = (U - 6) / 2;
+        localBox(opaqueBuf, it, u1, 10, V-2, u1+uw, 41, V, hi(P.cabinetTrim, sel), 0);
+        localBox(opaqueBuf, it, u1 + uw*0.35, 35, V, u1 + uw*0.65, 37, V+1.3, P.metal, 4);
+      }
+      localBox(opaqueBuf, it, U-26, 46, V*0.5-6, U-14, 58, V*0.5+6, P.metal, 4);
+      localBox(opaqueBuf, it, U-32, 58, V*0.5-12, U-8, 70, V*0.5+12, ledCol, 6);
+      localBox(opaqueBuf, it, 12, 46, 12, 30, 64, 30, [0.76,0.52,0.40], 0);
+      localBox(opaqueBuf, it, 8, 64, 8, 34, 86, 34, [0.27,0.49,0.33], 3);
     }
-    // Designer mushroom warm bedside lamp + Potted indoor plant!
-    localBox(opaqueBuf, it, U-26, 46, V*0.5-6, U-14, 58, V*0.5+6, P.metal, 4);
-    localBox(opaqueBuf, it, U-32, 58, V*0.5-12, U-8, 70, V*0.5+12, ledCol, 6);
-    // Potted plant at North end
-    localBox(opaqueBuf, it, 12, 46, 12, 30, 64, 30, [0.76,0.52,0.40], 0);
-    localBox(opaqueBuf, it, 8, 64, 8, 34, 86, 34, [0.27,0.49,0.33], 3);
   }
 
   // --- 8. MILANESE ARCHITECTURAL LOFT PLATFORM (y = 182..294 cm!) ---
@@ -1390,7 +1394,7 @@
 
     // Cozy 130x200 Mattress + Duvet + 2 Pillows on top of loft (y = 191..210)
     localBox(opaqueBuf, it, 6, 191, 6, U-6, 209, V-8, sheet, 3);
-    localBox(opaqueBuf, it, 6, 194, 5, U-58, 212, V-7, duvet, 3);
+    localBox(opaqueBuf, it, 5, 194, 5, U-58, 212, V-7, duvet, 3);
     localBox(opaqueBuf, it, U-42, 209, 14, U-10, 220, V*0.48, sheet, 3);
     localBox(opaqueBuf, it, U-42, 209, V*0.52, U-10, 220, V-14, sheet, 3);
     if (southWallVisible) {
@@ -1400,40 +1404,67 @@
 
   // --- 9. STEPPED DRAWER STAIRCASE (4 low steps <= 92cm under East window + 3 high steps on solid wall!) ---
   function buildStorageStairs(it, sel, P, startIdx, count) {
-    const U = (it.face === 'N' || it.face === 'S') ? it.w : it.d;
-    const V = (it.face === 'N' || it.face === 'S') ? it.d : it.w;
     const body = hi(P.cabinet, sel);
     const trim = hi(P.cabinetTrim, sel);
     const tread = hi(P.wood, sel);
     const riser = 23;
-    const wallSteps = (startIdx === 4) ? 2 : count;
-    const stepLen = U / wallSteps;
 
-    for (let i = 0; i < wallSteps; i++) {
-      const stepNum = startIdx + i + 1;
-      const sh = stepNum * riser;
-      const u2 = U - i * stepLen;
-      const u1 = u2 - stepLen;
-      localBox(opaqueBuf, it, u1 + 0.5, 0, 0, u2 - 0.5, sh - 2.6, V - 1.5, body, 0);
-      localBox(opaqueBuf, it, u1, sh - 2.6, -0.5, u2, sh, V + 0.5, tread, 2);
-      if (sh > 20) {
-        localBox(opaqueBuf, it, u1 + 2.5, 4, V - 1.5, u2 - 2.5, sh - 5, V, trim, 0);
-        localBox(opaqueBuf, it, (u1+u2)/2 - 6, sh - 11, V, (u1+u2)/2 + 6, sh - 9, V + 1.3, P.metal, 4);
+    if (startIdx === 0) {
+      // OPEN-ENTRY NORTH FLIGHT (Steps 1-4 climbing West -> East along solid North wall x=275..415, z=0..54!)
+      const northSteps = [
+        [275, 303, 1 * riser],
+        [303, 331, 2 * riser],
+        [331, 359, 3 * riser],
+        [359, 415, 4 * riser], // 56x54 NE Corner Landing
+      ];
+      for (let i = 0; i < northSteps.length; i++) {
+        const [x1, x2, sh] = northSteps[i];
+        opaqueBuf.box(x1 + 0.3, 0, 0, x2 - 0.2, sh - 2.6, 53.5, body, 0);
+        opaqueBuf.box(x1, sh - 2.6, 0, x2, sh, 54.4, tread, 2);
       }
-    }
-    if (startIdx === 4) {
-      // Grounded Step 7 L-Landing (x=306..359, z=64..117.8, h=161) -> wide 33cm turn from Step 6, clean 0.2cm joint before Loft NE column!
+      // Step 1 front pull-out drawer facing South (100% unobstructed in room center!)
+      opaqueBuf.box(277.5, 3, 53, 300.5, 19, 54.2, trim, 0);
+      opaqueBuf.box(285, 13, 54.2, 293, 14.8, 55.4, P.metal, 4);
+    } else {
+      // EAST FLIGHT (Steps 5-6 on solid East wall x=359..415, z=54..118 -> stops 13cm BEFORE East window!)
+      const eastSteps = [
+        [54, 86, 5 * riser],
+        [86, 118, 6 * riser],
+      ];
+      for (const [z1, z2, sh] of eastSteps) {
+        opaqueBuf.box(359.2, 0, z1 + 0.2, 415, sh - 2.6, z2 - 0.2, body, 0);
+        opaqueBuf.box(359, sh - 2.6, z1, 415, sh, z2, tread, 2);
+      }
+      // South safety balustrade on Step 6 (x=359..415, z=115..118, y=138..224)
+      opaqueBuf.box(359, 138, 115, 362, 224, 118, P.metal, 4);
+      opaqueBuf.box(412, 138, 115, 415, 224, 118, P.metal, 4);
+      opaqueBuf.box(359, 220.5, 115, 415, 224, 118, P.metal, 4);
+      for (let rx = 368; rx <= 406; rx += 9.5) {
+        opaqueBuf.box(rx, 138, 115.5, rx + 2.5, 220.5, 117.5, tread, 2);
+      }
+
+      // STEP 7 SBARCO (x=305..359, z=58..117.8, h=161) + Tall Under-Stair Closet facing West (100% open!)
       const sh = 7 * riser;
-      opaqueBuf.box(306.5, 0, 64.5, 358.5, sh - 2.6, 117.6, body, 0);
-      opaqueBuf.box(306, sh - 2.6, 64, 359, sh, 117.8, tread, 2);
-      opaqueBuf.box(309, 4, 63, 355, sh - 6, 64.8, trim, 0);
-      opaqueBuf.box(326, sh - 16, 61.8, 338, sh - 14, 63.2, P.metal, 4);
-      // North safety rail along z=64..67 (leaves Step 6->Sbarco turn 100% open!)
-      opaqueBuf.box(306, sh, 64, 309, 218, 67, P.metal, 4);
-      opaqueBuf.box(356, sh, 64, 359, 218, 67, P.metal, 4);
-      opaqueBuf.box(306, 215, 64, 359, 218.5, 67, P.metal, 4);
-      for (let rx = 316; rx < 352; rx += 10) {
-        opaqueBuf.box(rx, sh, 64.5, rx + 2.5, 215, 66.5, tread, 2);
+      opaqueBuf.box(306.5, 0, 58, 358.8, sh - 2.6, 117.6, body, 0);
+      opaqueBuf.box(305, sh - 2.6, 58, 359, sh, 117.8, tread, 2);
+      // Clean solid divider panel between Steps 2-3 (z=54) and Sbarco (z=58)
+      opaqueBuf.box(305, 0, 54.4, 359, sh, 58, body, 0);
+      // Tall Double-Door Under-Stair Wardrobe/Shoe Closet facing WEST (x=305) straight into open room corridor!
+      opaqueBuf.box(305, 4, 60.5, 306.6, sh - 6, 87.5, trim, 0);
+      opaqueBuf.box(305, 4, 89.5, 306.6, sh - 6, 115, trim, 0);
+      opaqueBuf.box(303.6, 76, 83.5, 305, 98, 85.5, P.metal, 4);
+      opaqueBuf.box(303.6, 76, 91.5, 305, 98, 93.5, P.metal, 4);
+      // North & West architectural steel+oak safety balustrades on Sbarco (matches Loft rail y=236! East opens to Step 6, South opens 54cm onto Loft!)
+      opaqueBuf.box(305, sh, 55, 308, 236, 58, P.metal, 4);
+      opaqueBuf.box(356, sh, 55, 359, 236, 58, P.metal, 4);
+      opaqueBuf.box(305, 232, 55, 359, 236, 58, P.metal, 4);
+      for (let rx = 315; rx <= 348; rx += 10) {
+        opaqueBuf.box(rx, sh, 55.5, rx + 2.5, 232, 57.5, tread, 2);
+      }
+      opaqueBuf.box(305, sh, 114.5, 308, 236, 117.8, P.metal, 4);
+      opaqueBuf.box(305, 232, 58, 308, 236, 117.8, P.metal, 4);
+      for (let rz = 66; rz <= 106; rz += 10) {
+        opaqueBuf.box(305.5, sh, rz, 307.5, 232, rz + 2.5, tread, 2);
       }
     }
   }
@@ -1539,7 +1570,7 @@
   // =========================================================================
   // 8. 3D CAMERA CONTROLS & RAY PICKING
   // =========================================================================
-  // === UNIFIED V7 POINTER ENGINE (1-finger Orbit, 2-finger Pinch-Zoom + Pan, Tap-to-Select) ===
+  // === UNIFIED V8 POINTER ENGINE (1-finger Orbit, 2-finger Pinch-Zoom + Pan, Tap-to-Select) ===
   const activePtrs = new Map();
   let drag3D = false, pan3D = false, wasPinch = false;
   let lx = 0, ly = 0, dx0 = 0, dy0 = 0, lastPinchDist = 0, lastMidX = 0, lastMidY = 0;
@@ -1632,7 +1663,7 @@
       const t = rayAABB(camPos, [dx,dy,dz], [it.x, it.y1, it.z], [it.x+it.w, Math.max(it.y2, it.type.includes('desk') ? state.deskHeight+45 : it.y2), it.z+it.d]);
       if (t !== null && t < bestT) { bestT = t; bestId = it.id; }
       if (it.type === 'stair_high') {
-        const t2 = rayAABB(camPos, [dx,dy,dz], [306, 0, 64], [359, 168, 118]);
+        const t2 = rayAABB(camPos, [dx,dy,dz], [305, 0, 58], [359, 168, 118]);
         if (t2 !== null && t2 < bestT) { bestT = t2; bestId = it.id; }
       }
     }
@@ -1823,24 +1854,24 @@
         : it.type === 'loft_platform' ? 'SOPPALCO H182'
         : it.type === 'bridge_cabinets' ? 'PONTE H168–294'
         : it.type === 'window_bench' ? 'Panca 123'
-        : it.type === 'daybed' ? 'Divano 123'
+        : it.type === 'daybed' ? (it.w < 95 ? 'Poltrona' : 'Divano 123')
         : it.type === 'stair_low' ? 'Scala 1-4'
-        : it.type === 'stair_high' ? 'Scala 5-7'
+        : it.type === 'stair_high' ? 'Scala 5-6'
         : it.type === 'mirror_library' ? 'Specchio+Lib'
         : it.type === 'tall_library' ? `Lib.${it.w}`
-        : 'Comod.Est';
+        : (it.d < 70 ? 'Mob.Est' : 'Comod.Est');
       const lyOff = it.type === 'loft_platform' ? -fd*0.32 : (it.type === 'bridge_cabinets' ? 0 : 0);
       if (it.type === 'stair_high') {
-        const [lx, lz] = toPlan(306, 64);
+        const [lx, lz] = toPlan(305, 58);
         ctx.save();
         ctx.fillStyle = it.swatch; ctx.globalAlpha = sel ? 0.96 : 0.84;
-        ctx.fillRect(lx, lz, 53*sc, 54*sc);
+        ctx.fillRect(lx, lz, 54*sc, 60*sc);
         ctx.globalAlpha = 1;
         ctx.strokeStyle = sel ? primaryCol : (light ? '#3f3f46' : '#d4d4d8');
         ctx.lineWidth = sel ? 2.5 : 1.2;
-        ctx.strokeRect(lx, lz, 53*sc, 54*sc);
+        ctx.strokeRect(lx, lz, 54*sc, 60*sc);
         ctx.fillStyle = '#18181b'; ctx.font = '600 8.5px system-ui, sans-serif';
-        ctx.fillText('Sbarco', lx + 26.5*sc, lz + 27*sc);
+        ctx.fillText('Sbarco', lx + 27*sc, lz + 30*sc);
         ctx.restore();
       }
       const lblW = ctx.measureText(lbl).width + 6;
@@ -1869,7 +1900,8 @@
       drawClearance(148, 98, 351, 98, '203 cm', 0.68);
     } else if (state.conceptIdx === 1) {
       drawClearance(82, 58, 82, 184, '126 cm', 0.48);
-      drawClearance(212, 54, 212, 118, '64 cm', 0.50);
+      drawClearance(190, 54, 190, 118, '64 cm', 0.50);
+      drawClearance(227, 27, 275, 27, '48 cm', 0.50);
     } else {
       drawClearance(68, 88, 281, 88, '213 cm', 0.28);
       drawClearance(212, 40, 212, 106, '66 cm', 0.28);
@@ -1903,7 +1935,7 @@
     let hit = null;
     for (let i = items.length - 1; i >= 0; i--) {
       const it = items[i];
-      if ((rx >= it.x && rx <= it.x + it.w && rz >= it.z && rz <= it.z + it.d) || (it.type === 'stair_high' && rx >= 306 && rx <= 359 && rz >= 64 && rz <= 118)) { hit = it; break; }
+      if ((rx >= it.x && rx <= it.x + it.w && rz >= it.z && rz <= it.z + it.d) || (it.type === 'stair_high' && rx >= 305 && rx <= 359 && rz >= 58 && rz <= 118)) { hit = it; break; }
     }
     selectItem(hit ? hit.id : null);
   });
